@@ -1,13 +1,15 @@
 <h1 align="center">Hi , I'm Habiba Akter</h1>
 <h3 align="center">A passionate full stack developer from Bangladesh</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=habiba22akter&label=Profile%20views&color=0e75b6&style=flat" alt="habiba22akter" /> </p>
+- I am a graduate in **Information and Communication Engineering (ICE) from Noakhali Science and Technology University (NSTU), where I completed my B.Sc. in Engineering.**
 
-- 👨‍💻 All of my projects are available at [https://habiba-portfolio-ten.vercel.app/](https://habiba-portfolio-ten.vercel.app/)
+- I enjoy building **modern, responsive, and user-friendly web applications while continuously exploring new technologies, improving my problem-solving skills, and collaborating on exciting projects.**
 
-- 📫 How to reach me **habiba22akter39@gmail.com**
+- Portfilo: [https://habiba-portfolio-ten.vercel.app/](https://habiba-portfolio-ten.vercel.app/)
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1L7bFmWzSCWuNFtH3WZnh5x7qRdRezFUb/view?usp=sharing](https://drive.google.com/file/d/1L7bFmWzSCWuNFtH3WZnh5x7qRdRezFUb/view?usp=sharing)
+- How to reach me **habiba22akter39@gmail.com**
+
+- Resume: [https://drive.google.com/file/d/1L7bFmWzSCWuNFtH3WZnh5x7qRdRezFUb/view?usp=sharing](https://drive.google.com/file/d/1L7bFmWzSCWuNFtH3WZnh5x7qRdRezFUb/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -18,6 +20,7 @@
 <a href="https://www.codechef.com/users/habiba_shifa" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="habiba_shifa" height="30" width="40" /></a>
 <a href="https://www.hackerrank.com/jemi22shifa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="jemi22shifa" height="30" width="40" /></a>
 <a href="https://codeforces.com/profile/habiba_akter" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="habiba_akter" height="30" width="40" /></a>
+<a href="https://www.hackerearth.com/@jemi22shifa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="@jemi22shifa" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
